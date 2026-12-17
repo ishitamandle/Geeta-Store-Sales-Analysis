@@ -42,6 +42,8 @@ An Excel-based data analytics project analyzing Geeta Store's 2022 clothing sale
 
 Excel Workbook: Contains the sales data, analysis, Pivot Tables, charts, and dashboard.
 
+[Download Excel Workbook](Geeta%20Store%20Sales%20Analysis.xlsx)
+
 💡 Key Learning
 
 Gained practical experience in data cleaning, sales analysis, Pivot Tables, and interactive dashboard development using Excel.
